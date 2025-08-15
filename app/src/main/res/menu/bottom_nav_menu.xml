@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/navigation_importer"
+        android:icon="@drawable/ic_scan_modern"
+        android:title="@string/title_importer" />
+
+    <item
+        android:id="@+id/navigation_dashboard"
+        android:icon="@drawable/ic_analytics_modern"
+        android:title="@string/title_dashboard" />
+
+    <item
+        android:id="@+id/navigation_resultat"
+        android:icon="@drawable/ic_receipt_modern"
+        android:title="@string/title_resultat" />
+
+</menu>

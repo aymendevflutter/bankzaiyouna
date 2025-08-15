@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:padding="8dp"
+    android:background="?android:attr/selectableItemBackground"
+    android:layout_marginVertical="2dp">
+
+    <TextView
+        android:id="@+id/textRef"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Réf"
+        android:textSize="13sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:background="@drawable/modern_table_cell"
+        android:padding="10dp"
+        android:layout_marginEnd="2dp"
+        android:minWidth="60dp" />
+
+    <TextView
+        android:id="@+id/textDate"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.2"
+        android:text="Date"
+        android:textSize="13sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:background="@drawable/modern_table_cell"
+        android:padding="10dp"
+        android:layout_marginEnd="2dp"
+        android:minWidth="80dp" />
+
+    <TextView
+        android:id="@+id/textAgence"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1.5"
+        android:text="Agence"
+        android:textSize="13sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:background="@drawable/modern_table_cell"
+        android:padding="10dp"
+        android:layout_marginEnd="2dp"
+        android:minWidth="100dp" />
+
+    <TextView
+        android:id="@+id/textConso"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="Conso"
+        android:textSize="13sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:background="@drawable/modern_table_cell"
+        android:padding="10dp"
+        android:layout_marginEnd="2dp"
+        android:minWidth="60dp" />
+
+    <TextView
+        android:id="@+id/textHT"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="HT"
+        android:textSize="13sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:background="@drawable/modern_table_cell"
+        android:padding="10dp"
+        android:layout_marginEnd="2dp"
+        android:minWidth="70dp" />
+
+    <TextView
+        android:id="@+id/textTVA"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="TVA"
+        android:textSize="13sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:background="@drawable/modern_table_cell"
+        android:padding="10dp"
+        android:layout_marginEnd="2dp"
+        android:minWidth="60dp" />
+
+    <TextView
+        android:id="@+id/textTTC"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="1"
+        android:text="TTC"
+        android:textSize="13sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:background="@drawable/modern_table_cell"
+        android:padding="10dp"
+        android:layout_marginEnd="2dp"
+        android:minWidth="70dp" />
+
+    <TextView
+        android:id="@+id/textLibelle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_weight="2"
+        android:text="Libellé"
+        android:textSize="13sp"
+        android:textColor="@color/purple_700"
+        android:fontFamily="sans-serif-medium"
+        android:gravity="center"
+        android:background="@drawable/modern_table_cell"
+        android:padding="10dp"
+        android:minWidth="120dp" />
+
+</LinearLayout>

@@ -1,0 +1,20 @@
+<resources>
+
+    <!--  Nom de l'application -->
+    <string name="app_name">Fatoora</string>
+    <string name="app_title_ar">فاتورتي</string>
+
+    <!--  Textes de l’interface -->
+    <string name="import_file">🧾 Choisir une facture à traiter</string>
+    <string name="get_started">Get Started</string>
+    <string name="title_importer">Importer</string>
+    <string name="title_resultat">Résultat</string>
+    <string name="title_dashboard">OCR Text</string>
+
+    <!--  Options du type de facture -->
+    <string-array name="type_options">
+        <item>Type 1</item>
+        <item>Type 2</item>
+    </string-array>
+
+</resources>

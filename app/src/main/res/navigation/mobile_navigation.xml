@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/mobile_navigation"
+    app:startDestination="@id/navigation_importer">
+
+    <fragment
+        android:id="@+id/navigation_importer"
+        android:name="com.example.z_factures.ui.home.ImporterFragment"
+        android:label="@string/title_importer"
+        tools:layout="@layout/fragment_importer" />
+
+    <fragment
+        android:id="@+id/navigation_dashboard"
+        android:name="com.example.z_factures.ui.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard"
+        tools:layout="@layout/fragment_dashboard">
+
+        <!-- 👇 Action pour aller vers l’éditeur -->
+        <action
+            android:id="@+id/action_navigation_dashboard_to_fusedEditorFragment"
+            app:destination="@id/fusedEditorFragment" />
+    </fragment>
+
+    <!-- 👇 Nouvelle destination : l’éditeur plein écran -->
+    <fragment
+        android:id="@+id/fusedEditorFragment"
+        android:name="com.example.z_factures.ui.dashboard.FusedEditorFragment"
+        android:label="Correction"
+        tools:layout="@layout/fragment_fused_editor">
+
+        <!-- Argument pour pré-remplir l’éditeur -->
+        <argument
+            android:name="initialText"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_resultat"
+        android:name="com.example.z_factures.ui.Resultat.ResultatFragment"
+        android:label="@string/title_resultat"
+        tools:layout="@layout/fragment_resultat" />
+
+</navigation>
